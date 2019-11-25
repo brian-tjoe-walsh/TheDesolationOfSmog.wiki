@@ -34,3 +34,7 @@ This project will be implemented with the following technologies:
 * Day 5: Work on CSS
 * Day 6: Create adjustable metric for data fetching
 * Day 7: Finish CSS 
+
+## Bonus Features
+
+* Be able to sort data based on personal music consumption
