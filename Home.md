@@ -29,4 +29,8 @@ This project will be implemented with the following technologies:
 ## Implementation Timeline
 
 * Day 1-2:Teach myself D3. From speaking to TA's, this is a reasonable timeframe to learn how to use D3 before beginning the implementation process
-* Day 3: Begin working on background grid component with 
+* Day 3: Begin working on background grid component with Circles
+* Day 4: Incorporate Spotify API with D3 gridding
+* Day 5: Work on CSS
+* Day 6: Create adjustable metric for data fetching
+* Day 7: Finish CSS 
